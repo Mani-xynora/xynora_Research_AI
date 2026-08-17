@@ -1,0 +1,38 @@
+# ── AI Research Employee — Production Dependencies ─────────────────────
+# Core
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+pyyaml>=6.0.1
+
+# Async database
+sqlalchemy[asyncio]>=2.0.35
+aiosqlite>=0.20.0
+
+# File handling
+python-multipart>=0.0.12
+PyMuPDF>=1.24.0
+python-docx>=1.1.2
+
+# External APIs
+tavily-python>=0.5.0
+google-genai>=2.14.0
+google-auth>=2.56.0
+httpx>=0.27.0
+trafilatura>=1.8.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# Authentication
+bcrypt>=4.0.1
+itsdangerous>=2.2.0
+email-validator>=2.3.0
+Authlib>=1.3.0
+
+# Report / PDF generation
+reportlab>=4.2.0
+
+# Testing
+pytest>=8.3.0
+pytest-asyncio>=0.24.0

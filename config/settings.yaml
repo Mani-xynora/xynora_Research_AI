@@ -1,0 +1,48 @@
+# Default search configuration for the web search tool.
+search:
+  # Maximum number results returned per query.
+  max_results: 3
+  # Include the full extracted content of each page.
+  include_answer: true
+  # Search depth: "basic" or "advanced".
+  search_depth: "advanced"
+  # Topic: "general" or "news".
+  topic: "general"
+
+# LLM configuration used by the analyst agent (Gemini via google-genai).
+llm:
+  # Model identifier (e.g. gemini-3.5-flash-lite).
+  model: "gemini-3.5-flash-lite"
+  # Sampling temperature (0 = deterministic, 1 = creative).
+  temperature: 0.2
+  # Maximum tokens in the completion.
+  max_tokens: 4096
+  # Maximum number of source chunks fed into a single analysis prompt.
+  max_source_chars: 12000
+
+# Analyst agent configuration.
+analyst:
+  # Jaccard similarity threshold above which two sources are considered duplicates.
+  dedup_threshold: 0.85
+  # Maximum number of deduplicated sources sent to the LLM.
+  max_sources: 10
+
+# Report generator configuration for PDF output.
+report:
+  # Page size: "A4" or "letter".
+  page_size: "A4"
+  # Left / right / top / bottom margins in millimetres.
+  margin_left: 25
+  margin_right: 25
+  margin_top: 30
+  margin_bottom: 30
+  # Font sizes (in points).
+  title_font_size: 28
+  heading1_font_size: 18
+  heading2_font_size: 14
+  heading3_font_size: 12
+  body_font_size: 10
+  # Chart defaults.
+  chart_width: 480
+  chart_height: 320
+  chart_dpi: 150
